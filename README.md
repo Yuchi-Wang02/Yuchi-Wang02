@@ -41,6 +41,12 @@ A sector-ETF study of **trading costs, calendar sensitivity and accounting recon
 
 [Research site](https://yuchi-wang02.github.io/rebalance-lab/) · [Code and validation memo](https://github.com/Yuchi-Wang02/rebalance-lab) · [Personal review record](https://github.com/Yuchi-Wang02/rebalance-lab/blob/main/results/owner-review-progress.json)
 
+### SPMO Momentum Monitor · Fund analytics and excess-return attribution
+
+A dashboard for the Invesco S&P 500 Momentum ETF that tracks **99 holdings every 60 seconds**, factor rotation across 13 style ETFs and a Brinson split of excess return into sector allocation and stock selection. Three research notes use the same data: one theme holding about half the fund explains −11.9 of −12.0 pp after the September 2026 rebalance; index rules explain most of the SPMO–MTUM gap; and a "momentum lagging" signal does not forecast the next month (t = −0.7, 20 events). Market data comes from Yahoo Finance; the studies are retrospective.
+
+[Live demo](https://yuchi-wang02.github.io/spmo-monitor/) · [Research notes](https://github.com/Yuchi-Wang02/spmo-monitor/blob/main/research/README.md) · [Code](https://github.com/Yuchi-Wang02/spmo-monitor)
+
 **Additional research:** [Jev Scope Challenge](https://github.com/Yuchi-Wang02/jev-scope-challenge) explores evidence ownership, rule-grounded decisions and model-evaluation limitations.
 
 ## How I work
