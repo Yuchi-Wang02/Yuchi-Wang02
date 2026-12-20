@@ -1,56 +1,76 @@
-# Yuchi Wang
+<p>
+<a href="https://yuchi-wang02.github.io/one-van-41-bike-stations/">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/hero-mobile.webp">
+  <img src="assets/hero.webp" width="100%" alt="Yuchi Wang · Operations analytics and data visualization · Washington, DC. A red van arrives at a full bike station by the Tidal Basin.">
+</picture>
+</a>
+</p>
 
-**Business analytics, customer workflows and AI evaluation**
+**[Résumé (PDF)](assets/Yuchi_Wang_Resume.pdf)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/yuchi-wang1202/) &nbsp; · &nbsp; [Email](mailto:yuchiwang02@outlook.com)
 
-I'm an M.S. student in **Business Analytics and Artificial Intelligence at Johns Hopkins Carey Business School** (expected August 2027). I graduated **cum laude from Ohio State**, with a background in accounting and logistics management.
+I’m an MS student in Business Analytics and AI at **Johns Hopkins Carey** (expected August 2027). At **SF Express**, I built an Excel model to compare warehouse automation costs. At **Ipsos**, I tracked what customers liked and disliked across 20 products.
 
-My projects connect business analysis with AI: checking claims against source data, evaluating model limitations and developing traceable customer workflows. My experience includes consumer insights at **Ipsos**, supply chain analysis at **SF Express**, and international student onboarding as an **Ohio State Peer Advisor**.
+### One van, 41 bike stations
 
-Washington, DC · **[Resume (PDF)](assets/Yuchi_Wang_Resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/yuchi-wang1202/) · [Email](mailto:yuchiwang02@outlook.com) · [Hugging Face](https://huggingface.co/Yuchiwang02)
+What happens when all 27 docks fill up? Our class dashboard suggested shuttling bikes 324 meters to the next station. I tested 35 versions of that plan. The best cut simulated trip failures by just 5%.
 
-## Selected projects
+I’d base the van at **14th Street** and take extra bikes to a depot. In a replay of 53,000+ trips over 12 cherry blossom festival days, this cut failures by **49% in 66 van hours** compared with no van. Roaming all 41 stations took 145 hours for a 48% reduction.
 
-### CSM Copilot · Customer onboarding and technical handoffs
+[**Tableau**](https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard) · [Run sheet](https://yuchi-wang02.github.io/one-van-41-bike-stations/run-sheet.pdf) · [Excel](https://github.com/Yuchi-Wang02/one-van-41-bike-stations/blob/main/excel/Bike_Van_Planner.xlsx) · [Python & SQL](https://github.com/Yuchi-Wang02/one-van-41-bike-stations)
 
-An AI-assisted prototype that separates missing onboarding evidence from failed checks, then prepares bilingual follow-ups and traceable technical handoffs. The workflow covers **five synthetic accounts, six app/platform integrations and eight MCP tools**. The browser demo replays saved outputs; it does not establish customer impact.
+<p>
+<a href="https://yuchi-wang02.github.io/bizhallu/portfolio_demo_v2.html?case=q_0069">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/tins-mobile.webp">
+  <img src="assets/tins.webp" width="100%" alt="BizHallu, September 2011. The tin set led net revenue at £9,971.51 but was missing from the AI’s top three. The cake stand ranked second and the jumbo bag third.">
+</picture>
+</a>
+</p>
 
-[Interactive demo](https://yuchi-wang02.github.io/csm-copilot/#start) · [Code and contribution statement](https://github.com/Yuchi-Wang02/csm-copilot) · [Evaluation](https://github.com/Yuchi-Wang02/csm-copilot/blob/main/evidence/EVALUATION.md)
+**[BizHallu](https://github.com/Yuchi-Wang02/bizhallu)** · I asked Qwen for the top three products by net revenue. It copied all three amounts correctly and got every rank wrong. The £9,971.51 tin set never made the list. This is one of 100 questions I tested against retail transactions.
 
-### BizHallu · Checking AI-generated business claims
+[**Inspect the eight rows**](https://yuchi-wang02.github.io/bizhallu/portfolio_demo_v2.html?case=q_0069) · [Methods](https://yuchi-wang02.github.io/bizhallu/detector_interpretation.html)
 
-**A correct amount can still support an incorrect claim.** This workflow connects retail transactions, 100 reproducible business questions and local model answers. One inspectable case pairs the correct amount with rank 3 when the displayed evidence places the product seventh. The evaluation uses provisional, AI-assisted labels without independent human annotation.
+<p>
+<a href="https://github.com/Yuchi-Wang02/spmo-monitor/blob/main/research/01-momentum-unwind-2026.md">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/night-mobile.webp">
+  <img src="assets/night.webp" width="100%" alt="SPMO, September 18 to December 18, 2026. The 28 AI infrastructure stocks made up 49.6% of a reconstructed portfolio and accounted for 11.9 percentage points of its 12.0% loss.">
+</picture>
+</a>
+</p>
 
-[Inspect the ranking error](https://yuchi-wang02.github.io/bizhallu/portfolio_demo_v2.html?case=q_0064) · [Methods and results](https://yuchi-wang02.github.io/bizhallu/detector_interpretation.html) · [Code](https://github.com/Yuchi-Wang02/bizhallu)
+**[SPMO Monitor](https://github.com/Yuchi-Wang02/spmo-monitor)** · How diversified are 99 stocks? I grouped 28 companies that supply AI data centers. Using October 28 holdings to reconstruct the portfolio, I traced **11.9 percentage points of its 12.0% loss** to that group.
+
+[**End-of-day dashboard**](https://yuchi-wang02.github.io/spmo-monitor/) · [Attribution study](https://github.com/Yuchi-Wang02/spmo-monitor/blob/main/research/01-momentum-unwind-2026.md)
+
+### A petal on a server rack
+
+Look back at the blue tin. There’s a cherry blossom petal on its lid, too. I like finding small details that connect two pictures. **[Ink & Motion](https://github.com/Yuchi-Wang02/ink-and-motion)** is where I collect those ideas and try them in illustrations, maps and dashboards.
+
+[Illustration gallery](https://yuchi-wang02.github.io/ink-and-motion/) · [Tableau study](https://yuchi-wang02.github.io/ink-and-motion/applications/#tableau)
 
 <details>
-<summary>See the example: the same amount, a different rank</summary>
+<summary><strong>Five more projects</strong> · Logistics, customer onboarding, finance and AI</summary>
 
-[![April 2011: the model gives rank 3 while the source evidence gives rank 7 for the same product and GBP 4,173.18. Curated evidence check.](assets/bizhallu-case.svg)](https://yuchi-wang02.github.io/bizhallu/portfolio_demo_v2.html?case=q_0064)
+- **[DelaySentinel](https://github.com/Yuchi-Wang02/delaysentinel)** — Two fields explain a delivery model’s perfect historical score. A [separate analysis of 37,702 Olist orders](https://github.com/Yuchi-Wang02/delaysentinel/blob/main/docs/olist_reference.md) asks which orders to review at checkout.
+- **[CSM Copilot](https://github.com/Yuchi-Wang02/csm-copilot)** — [Replay a bilingual onboarding workflow](https://yuchi-wang02.github.io/csm-copilot/#start) that distinguishes a failed check from missing evidence across five synthetic accounts.
+- **[Rebalance Lab](https://github.com/Yuchi-Wang02/rebalance-lab)** — I reconciled a historical trade using Python. The [validation memo](https://yuchi-wang02.github.io/rebalance-lab/assets/rebalance-lab-validation-memo.pdf) compares six rebalancing calendars and four cost assumptions.
+- **[Jev Scope Challenge](https://github.com/Yuchi-Wang02/jev-scope-challenge)** — [Try four messages](https://yuchi-wang02.github.io/jev-scope-challenge/) and decide whether to cancel a mobile plan or keep it.
+- **[Overnight Decision Lab](https://github.com/Yuchi-Wang02/overnight-decision-lab)** — [Read the forecast protocol](https://yuchi-wang02.github.io/overnight-decision-lab/#protocol) separating a 127-night historical study from future paper trades.
 
 </details>
 
-### DelaySentinel · Logistics data and model evaluation
+<details>
+<summary><strong>Background, contributions and credits</strong></summary>
 
-An audit of a published Llama fine-tune identifies **label leakage behind a perfect historical test score**, using simple baselines, feature ablations and behavioral probes. A separate classical-model study evaluates checkout-time information on 37,702 later Olist orders. Both studies are retrospective evaluations.
+I graduated *cum laude* from Ohio State in accounting and logistics management. As a peer advisor, I helped with orientation and check-in for 60+ international students in English and Mandarin.
 
-[Case study](https://github.com/Yuchi-Wang02/delaysentinel/blob/main/docs/case_study.md) · [Olist study](https://github.com/Yuchi-Wang02/delaysentinel/blob/main/docs/olist_reference.md) · [Code](https://github.com/Yuchi-Wang02/delaysentinel)
+The bike project grew out of a two-person class dashboard. I extended it with a trip simulation and a dispatch plan. BizHallu’s labels are provisional and AI-assisted. SPMO’s self-hosted dashboard can refresh every 60 seconds.
 
-### Rebalance Lab · Financial analysis and model validation
+I use substantial AI assistance for implementation and review. The repositories document methods, contributions and limitations. Find me on [Hugging Face](https://huggingface.co/Yuchiwang02).
 
-A sector-ETF study of **trading costs, calendar sensitivity and accounting reconciliation**. Comparing six semiannual calendars and four cost scenarios shows how assumptions can change the conclusion. The repository includes saved results, paired uncertainty estimates and a dated record of my transaction-level accounting checks.
+The illustrations on this page were generated with Gemini. The display type is Instrument Serif.
 
-[Research site](https://yuchi-wang02.github.io/rebalance-lab/) · [Code and validation memo](https://github.com/Yuchi-Wang02/rebalance-lab) · [Personal review record](https://github.com/Yuchi-Wang02/rebalance-lab/blob/main/results/owner-review-progress.json)
-
-### SPMO Momentum Monitor · Fund analytics and excess-return attribution
-
-A dashboard for the Invesco S&P 500 Momentum ETF that tracks **99 holdings every 60 seconds**, factor rotation across 13 style ETFs and a Brinson split of excess return into sector allocation and stock selection. Three research notes use the same data: one theme holding about half the fund explains −11.9 of −12.0 pp after the September 2026 rebalance; index rules explain most of the SPMO–MTUM gap; and a "momentum lagging" signal does not forecast the next month (t = −0.7, 20 events). Market data comes from Yahoo Finance; the studies are retrospective.
-
-[Live demo](https://yuchi-wang02.github.io/spmo-monitor/) · [Research notes](https://github.com/Yuchi-Wang02/spmo-monitor/blob/main/research/README.md) · [Code](https://github.com/Yuchi-Wang02/spmo-monitor)
-
-**Additional research:** [Jev Scope Challenge](https://github.com/Yuchi-Wang02/jev-scope-challenge) explores evidence ownership, rule-grounded decisions and model-evaluation limitations.
-
-## How I work
-
-These personal projects use substantial AI assistance for implementation and review. The repositories document methods, saved evidence, personal contributions and limitations. My focus is on understanding the business question and checking what the results actually support.
-
-*Resume updated October 15, 2026.*
+</details>
