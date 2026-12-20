@@ -11,9 +11,16 @@
 
 I’m studying Business Analytics and AI at **Johns Hopkins Carey** (MS expected August 2027). At **SF Express**, I built an Excel model to compare warehouse automation costs. At **Ipsos**, I tracked what customers liked and disliked across 20 products.
 
-### One van, 41 bike stations
+<p>
+<a name="one-van-41-bike-stations" href="https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard">
+<picture>
+  <source media="(max-width: 960px)" srcset="assets/bike-mobile.webp">
+  <img src="assets/bike.webp" width="100%" alt="One van, 41 bike stations. In a 12-day Capital Bikeshare simulation, basing the van at 14th Street saved 23 trips per van hour compared with no van. Roaming all 41 stations saved 10 per hour and the shuttle to 12th Street saved 1.">
+</picture>
+</a>
+</p>
 
-What happens when all 27 docks fill up? Our class dashboard suggested shuttling bikes 324 meters to the next station. I tested 35 versions of that plan. The best cut simulated trip failures by just 5%.
+**[One Van, 41 Bike Stations](https://github.com/Yuchi-Wang02/one-van-41-bike-stations)** · What happens when all 27 docks fill up? Our class dashboard suggested shuttling bikes 324 meters to the next station. I tested 35 versions of that plan. The best cut simulated trip failures by just 5%.
 
 I’d base the van at **14th Street** and take extra bikes to a depot. I replayed 53,000+ trips across 12 cherry blossom festival days. Compared with no van, this plan cut failures by **49% in 66 van hours**. Roaming all 41 stations took 145 hours for a 48% reduction.
 
