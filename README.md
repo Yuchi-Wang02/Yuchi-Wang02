@@ -47,18 +47,29 @@ I’d base the van at **14th Street** and take extra bikes to a depot. I replaye
 
 ### A petal on a server rack
 
-Look back at the blue tin. The same pink petal rests on its lid. I like finding small details that tie two pictures together. In **[Ink & Motion](https://github.com/Yuchi-Wang02/ink-and-motion)**, I explore how to carry an idea from a sketch into a map or a dashboard.
+Look back at the blue tin. The same pink petal rests on its lid. I like using a tiny detail to connect two scenes. See if you can spot the petal in each of the six illustrations below.
 
-[Illustration gallery](https://yuchi-wang02.github.io/ink-and-motion/) · [Tableau study](https://yuchi-wang02.github.io/ink-and-motion/applications/#tableau)
+<p align="center">
+<a href="https://yuchi-wang02.github.io/ink-and-motion/"><picture><source media="(max-width: 960px)" srcset="assets/ink-mobile.webp"><img src="assets/ink.webp" width="48%" alt="Ink &amp; Motion · Explore the gallery. A red dip pen draws a lake shore, and a canoe glides across the drawing. Follow a line from a pen nib to the shore of a lake. Then see how a sketch becomes a map."></picture></a>&nbsp;&nbsp;<a href="https://github.com/Yuchi-Wang02/delaysentinel#stress-testing-the-answer"><picture><source media="(max-width: 960px)" srcset="assets/delay-mobile.webp"><img src="assets/delay.webp" width="48%" alt="DelaySentinel · Read the audit. A red parcel on a warehouse conveyor. Naming the supervisor “Mr. Delayed” flipped all 84 predictions. “Mr. Heavy” changed none."></picture></a>
+</p>
+
+<p align="center">
+<a href="https://yuchi-wang02.github.io/csm-copilot/?run=qwen4-batch#model-runs"><picture><source media="(max-width: 960px)" srcset="assets/csm-mobile.webp"><img src="assets/csm.webp" width="48%" alt="CSM Copilot · Replay the case. Two colleagues pass a checklist from one hand to another. Six iOS checks passed in a simulated review. Did that justify saying “full compliance”?"></picture></a>&nbsp;&nbsp;<a href="https://yuchi-wang02.github.io/jev-scope-challenge/"><picture><source media="(max-width: 960px)" srcset="assets/jev-mobile.webp"><img src="assets/jev.webp" width="48%" alt="Jev Scope Challenge · Try four messages. A red handset with a curled telephone cord and two speech bubbles. Cancel the insurance. Keep the mobile plan. Can an AI tell which is which in four messages?"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://yuchi-wang02.github.io/rebalance-lab/pilot.html#calendars"><picture><source media="(max-width: 960px)" srcset="assets/rebalance-mobile.webp"><img src="assets/rebalance.webp" width="48%" alt="Rebalance Lab · Compare calendars. A page turns on a desk calendar in afternoon light. Over 25 years, monthly rebalancing beat three semiannual schedules and trailed the other three."></picture></a>&nbsp;&nbsp;<a href="https://yuchi-wang02.github.io/overnight-decision-lab/#protocol"><picture><source media="(max-width: 960px)" srcset="assets/overnight-mobile.webp"><img src="assets/overnight.webp" width="48%" alt="Overnight Decision Lab · Read the protocol. A letter beside an alarm clock at daybreak in Washington, DC. Before seeing either quote, can an AI forecast the next morning’s bids for a call and a put?"></picture></a>
+</p>
 
 <details>
-<summary><strong>Five more projects</strong> · Logistics, customer onboarding, finance and AI</summary>
+<summary><strong>Code, methods and supporting work</strong></summary>
 
-- **[DelaySentinel](https://github.com/Yuchi-Wang02/delaysentinel)** — Two fields explain a delivery model’s perfect historical score. A [separate analysis of 37,702 Olist orders](https://github.com/Yuchi-Wang02/delaysentinel/blob/main/docs/olist_reference.md) asks which orders to review at checkout.
-- **[CSM Copilot](https://github.com/Yuchi-Wang02/csm-copilot)** — [Replay a bilingual onboarding workflow](https://yuchi-wang02.github.io/csm-copilot/#start) that distinguishes a failed check from missing evidence across five synthetic accounts.
-- **[Rebalance Lab](https://github.com/Yuchi-Wang02/rebalance-lab)** — I reconciled a historical trade using Python. The [validation memo](https://yuchi-wang02.github.io/rebalance-lab/assets/rebalance-lab-validation-memo.pdf) compares six rebalancing calendars and four cost assumptions.
-- **[Jev Scope Challenge](https://github.com/Yuchi-Wang02/jev-scope-challenge)** — [Try four messages](https://yuchi-wang02.github.io/jev-scope-challenge/) and decide whether to cancel a mobile plan or keep it.
-- **[Overnight Decision Lab](https://github.com/Yuchi-Wang02/overnight-decision-lab)** — [Read the forecast protocol](https://yuchi-wang02.github.io/overnight-decision-lab/#protocol) separating a 127-night historical study from future paper trades.
+- **[Ink & Motion](https://github.com/Yuchi-Wang02/ink-and-motion)** · A visual guide for AI agents. See how the same ideas carry into a [Tableau dashboard](https://yuchi-wang02.github.io/ink-and-motion/applications/#tableau).
+- **[DelaySentinel](https://github.com/Yuchi-Wang02/delaysentinel)** · Two fields explain a delivery model’s perfect historical score. A [separate study of 37,702 Olist orders](https://github.com/Yuchi-Wang02/delaysentinel/blob/main/docs/olist_reference.md) tests which orders to review at checkout.
+- **[CSM Copilot](https://github.com/Yuchi-Wang02/csm-copilot)** · [Replay a bilingual onboarding workflow](https://yuchi-wang02.github.io/csm-copilot/#start) that distinguishes a failed check from missing evidence across five synthetic accounts.
+- **[Jev Scope Challenge](https://github.com/Yuchi-Wang02/jev-scope-challenge)** · [Try four customer messages](https://yuchi-wang02.github.io/jev-scope-challenge/) and compare your decisions with the recorded answers from two models.
+- **[Rebalance Lab](https://github.com/Yuchi-Wang02/rebalance-lab)** · I reconciled a trade in Python. The three wins and three losses use a 12–1 momentum signal and five basis points per side. The [validation memo](https://yuchi-wang02.github.io/rebalance-lab/assets/rebalance-lab-validation-memo.pdf) covers four cost assumptions.
+- **[Overnight Decision Lab](https://github.com/Yuchi-Wang02/overnight-decision-lab)** · The [forecast protocol](https://yuchi-wang02.github.io/overnight-decision-lab/#protocol) separates a 127-night historical study from a prospective paper trading test.
 
 </details>
 
