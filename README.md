@@ -1,7 +1,7 @@
 <p>
 <a href="https://yuchi-wang02.github.io/one-van-41-bike-stations/">
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/hero-mobile.webp">
+  <source media="(max-width: 960px)" srcset="assets/hero-mobile.webp">
   <img src="assets/hero.webp" width="100%" alt="Yuchi Wang · Operations analytics and data visualization · Washington, DC. A red van arrives at a full bike station by the Tidal Basin.">
 </picture>
 </a>
@@ -9,20 +9,20 @@
 
 **[Résumé (PDF)](assets/Yuchi_Wang_Resume.pdf)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/yuchi-wang1202/) &nbsp; · &nbsp; [Email](mailto:yuchiwang02@outlook.com)
 
-I’m an MS student in Business Analytics and AI at **Johns Hopkins Carey** (expected August 2027). At **SF Express**, I built an Excel model to compare warehouse automation costs. At **Ipsos**, I tracked what customers liked and disliked across 20 products.
+I’m studying Business Analytics and AI at **Johns Hopkins Carey** (MS expected August 2027). At **SF Express**, I built an Excel model to compare warehouse automation costs. At **Ipsos**, I tracked what customers liked and disliked across 20 products.
 
 ### One van, 41 bike stations
 
 What happens when all 27 docks fill up? Our class dashboard suggested shuttling bikes 324 meters to the next station. I tested 35 versions of that plan. The best cut simulated trip failures by just 5%.
 
-I’d base the van at **14th Street** and take extra bikes to a depot. In a replay of 53,000+ trips over 12 cherry blossom festival days, this cut failures by **49% in 66 van hours** compared with no van. Roaming all 41 stations took 145 hours for a 48% reduction.
+I’d base the van at **14th Street** and take extra bikes to a depot. I replayed 53,000+ trips across 12 cherry blossom festival days. Compared with no van, this plan cut failures by **49% in 66 van hours**. Roaming all 41 stations took 145 hours for a 48% reduction.
 
 [**Tableau**](https://yuchi-wang02.github.io/one-van-41-bike-stations/#dashboard) · [Run sheet](https://yuchi-wang02.github.io/one-van-41-bike-stations/run-sheet.pdf) · [Excel](https://github.com/Yuchi-Wang02/one-van-41-bike-stations/blob/main/excel/Bike_Van_Planner.xlsx) · [Python & SQL](https://github.com/Yuchi-Wang02/one-van-41-bike-stations)
 
 <p>
 <a href="https://yuchi-wang02.github.io/bizhallu/portfolio_demo_v2.html?case=q_0069">
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/tins-mobile.webp">
+  <source media="(max-width: 960px)" srcset="assets/tins-mobile.webp">
   <img src="assets/tins.webp" width="100%" alt="BizHallu, September 2011. The tin set led net revenue at £9,971.51 but was missing from the AI’s top three. The cake stand ranked second and the jumbo bag third.">
 </picture>
 </a>
@@ -35,7 +35,7 @@ I’d base the van at **14th Street** and take extra bikes to a depot. In a repl
 <p>
 <a href="https://github.com/Yuchi-Wang02/spmo-monitor/blob/main/research/01-momentum-unwind-2026.md">
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/night-mobile.webp">
+  <source media="(max-width: 960px)" srcset="assets/night-mobile.webp">
   <img src="assets/night.webp" width="100%" alt="SPMO, September 18 to December 18, 2026. The 28 AI infrastructure stocks made up 49.6% of a reconstructed portfolio and accounted for 11.9 percentage points of its 12.0% loss.">
 </picture>
 </a>
@@ -47,7 +47,7 @@ I’d base the van at **14th Street** and take extra bikes to a depot. In a repl
 
 ### A petal on a server rack
 
-Look back at the blue tin. There’s a cherry blossom petal on its lid, too. I like finding small details that connect two pictures. **[Ink & Motion](https://github.com/Yuchi-Wang02/ink-and-motion)** is where I collect those ideas and try them in illustrations, maps and dashboards.
+Look back at the blue tin. The same pink petal rests on its lid. I like finding small details that tie two pictures together. In **[Ink & Motion](https://github.com/Yuchi-Wang02/ink-and-motion)**, I explore how to carry an idea from a sketch into a map or a dashboard.
 
 [Illustration gallery](https://yuchi-wang02.github.io/ink-and-motion/) · [Tableau study](https://yuchi-wang02.github.io/ink-and-motion/applications/#tableau)
 
